@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garvit Khare - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Overlay for mobile sidebar -->
+    <div class="overlay" id="overlay"></div>
+    
+    <!-- Sidebar for mobile -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-logo">Garvit Khare</div>
+            <button class="sidebar-close" id="sidebarClose">×</button>
+        </div>
+        <ul class="sidebar-menu">
+            <li class="sidebar-item active" data-tab="home">Home</li>
+            <li class="sidebar-item" data-tab="projects">Projects</li>
+            <li class="sidebar-item" data-tab="certificates">Certificates</li>
+            <li class="sidebar-item" data-tab="experience">Experience</li>
+        </ul>
+    </aside>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            <div class="logo">Garvit Khare</div>
+            <nav>
+                <ul class="nav-menu">
+                    <li class="nav-item active" data-tab="home">Home</li>
+                    <li class="nav-item" data-tab="projects">Projects</li>
+                    <li class="nav-item" data-tab="certificates">Certificates</li>
+                    <li class="nav-item" data-tab="experience">Experience</li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Tab -->
+        <div id="home" class="tab-content active">
+            <div class="hero">
+                <div class="name-container">
+                    <h1>Hi! Myself Garvit Khare</h1>
+                </div>
+                <p>B. Tech. in Mechanical Engineering <br> Web Developer </p>
+                <div class="contact-info">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=garvitkh03@gmail.com" class="contact-item">
+                        <span>Email</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/garvitkhare/" class="contact-item" target="_blank">
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://www.github.com/garvitkhare" class="contact-item" target="_blank">
+                        <span>GitHub</span>
+                    </a>
+                </div>
+                
+                <div class="intro-text">
+                    <p>
+                        I'm a Mechanical Engineering graduate from KNIT Sultanpur with a passion for technology and innovation. 
+                        My journey spans from hands-on engineering research to modern web development, combining technical expertise 
+                        with creative problem-solving skills.
+                    </p>
+                    <p>
+                        With experience in materials science research, web application development, and leadership roles, 
+                        I'm constantly exploring new technologies and methodologies to create impactful solutions.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projects Tab -->
+        <div id="projects" class="tab-content">
+            <h2 class="section-title">Projects</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <h3>Weather App</h3>
+                    <div class="tech-stack">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">OpenWeatherMap API</span>
+                    </div>
+                    <p>Built a responsive weather application that allows users to search and display real-time weather information for any city. Features include temperature, humidity, and weather conditions with over 90% accuracy across 5+ device types.</p>
+                    <a href="https://github.com/garvitkhare/Weather" class="card-link">View Project</a>
+                </div>
+
+                <div class="card">
+                    <h3>Quiz App</h3>
+                    <div class="tech-stack">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                    <p>Developed an interactive quiz application with a user-friendly interface. Features 5 different MCQs with a scoring system that tracks performance and displays final results.</p>
+                    <a href="https://github.com/garvitkhare/Quiz-App" class="card-link">View Project</a>
+                </div>
+
+                <div class="card">
+                    <h3>MoviSearch App</h3>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">OMDB API</span>
+                    </div>
+                    <p>Created a movie search application using React.js that displays 10 search results. Integrated Open Movie Database API to show movie names, release dates, and posters with 95% credibility across 10+ devices.</p>
+                    <a href="https://github.com/garvitkhare/MoviSearch" class="card-link">View Project</a>
+                </div>
+
+                <div class="card">
+                    <h3>FaceDetect App</h3>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">face-api.js</span>
+                    </div>
+                    <p>Engineered a face detection application achieving 90%+ accuracy in real-time detection. Features ability to label and store data for 10+ faces simultaneously with seamless cross-platform compatibility.</p>
+                    <a href="https://github.com/garvitkhare/FaceDetect" class="card-link">View Project</a>
+                </div>
+
+                <div class="card">
+                    <h3>Reliability Action Plan</h3>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Google Sheets</span>
+                        <span class="tech-tag">MS Excel</span>
+                        <span class="tech-tag">PowerPoint</span>
+                    </div>
+                    <p>Monitored 20 HHP Locomotive items, studied modifications, and compiled data into comprehensive databases. Created impactful presentation for Railway Board showcasing reliability improvements.</p>
+                    <a href="https://drive.google.com/file/d/1WopXWXIhTLYuUrx0iOFsd-wUEf3fZirj/view?usp=drive_link" class="card-link">View Project</a>
+                </div>
+
+                <div class="card">
+                    <h3>Al-Based MMCs Research</h3>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Stir Casting</span>
+                        <span class="tech-tag">Materials Science</span>
+                        <span class="tech-tag">Research</span>
+                    </div>
+                    <p>Fabricated Al-based composites with 5% SiC + GBA via stir casting. Achieved 1.5-4% density reduction, 250-300% energy absorption improvement, and 10-20% hardness increase while promoting bio-waste utilization.</p>
+                    <a href="https://drive.google.com/file/d/1dy-HG2qOXTHBjyvjQ08CE9iCeiGqmQ1K/view?usp=drive_link" class="card-link">View Project</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Certificates Tab -->
+        <div id="certificates" class="tab-content">
+            <h2 class="section-title">Certificates</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <h3>JavaScript DOM</h3>
+                    <p><strong>Issuer:</strong> Mindluster</p>
+                    <p>Comprehensive course covering JavaScript Document Object Model manipulation, event handling, and dynamic web content creation.</p>
+                    <a href="https://pdflink.to/dom/" class="card-link">View Certificate</a>
+                </div>
+
+                <div class="card">
+                    <h3>Software Engineering</h3>
+                    <p><strong>Issuer:</strong> JP Morgan</p>
+                    <p>Professional certification covering software development lifecycle, best practices, and industry-standard methodologies.</p>
+                    <a href="https://pdflink.to/jpmorgan/" class="card-link">View Certificate</a>
+                </div>
+
+                <div class="card">
+                    <h3>AWS Cloud Practitioner Essentials</h3>
+                    <p><strong>Issuer:</strong> Amazon Web Services</p>
+                    <p>Foundational certification covering AWS cloud services, architecture, security, and pricing models.</p>
+                    <a href="https://drive.google.com/file/d/12wjIrWf7UunctXeGEsQkSMiQjRUH7L3Z/view" class="card-link">View Certificate</a>
+                </div>
+
+                <div class="card">
+                    <h3>Fundamentals of Additive Manufacturing Technologies</h3>
+                    <p><strong>Issuer:</strong> NPTEL (Elite)</p>
+                    <p>Advanced course covering 3D printing technologies, materials, and applications in modern manufacturing.</p>
+                    <a href="https://drive.google.com/file/d/15YqADKdm9DJhiuX36uo2BNTC3OQOqldi/view?usp=drive_link" class="card-link">View Certificate</a>
+                </div>
+
+                <div class="card">
+                    <h3>Fundamentals of Nuclear Power Generation</h3>
+                    <p><strong>Issuer:</strong> NPTEL (Elite)</p>
+                    <p>Comprehensive study of nuclear physics, reactor design, safety systems, and power generation principles.</p>
+                    <a href="https://drive.google.com/file/d/13MYgD58LMZy6lbnOYPni0HwjMRFqLY1B/view?usp=drive_link" class="card-link">View Certificate</a>
+                </div>
+
+                <div class="card">
+                    <h3>Digital Marketing</h3>
+                    <p><strong>Issuer:</strong> Google</p>
+                    <p>Professional certification covering SEO, SEM, social media marketing, analytics, and digital advertising strategies.</p>
+                    <a href="https://pdflink.to/google/" class="card-link">View Certificate</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Experience Tab -->
+        <div id="experience" class="tab-content">
+            <h2 class="section-title">Experience</h2>
+            <div class="cards-container">
+                <div class="card experience-card">
+                    <h3>Summer Training Intern</h3>
+                    <div class="experience-duration">June 2024 - July 2024</div>
+                    <div class="experience-location">Research Design and Standard Organization, Lucknow, Uttar Pradesh</div>
+                    <ul class="experience-points">
+                        <li>Monitored 20 items of HHP Locomotives for comprehensive reliability assessment</li>
+                        <li>Analyzed and studied modification letters for concerned locomotive components</li>
+                        <li>Developed comprehensive MS Excel database documenting all modifications made in HHP Locomotive items</li>
+                        <li>Compiled and presented PowerPoint presentation of Reliability Action Plan featuring 5+ key modifications to the Railway Board</li>
+                    </ul>
+                    <a href="https://drive.google.com/file/d/1Qda_TJCpy9KNgTCh8_x5wIbE8BF2orCu/view?usp=drive_link" class="card-link">View Details</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
